@@ -1,5 +1,5 @@
-let boxes = document.querySelectorAll(".box");
-let message = document.querySelector("#message");
+let boxes = document.querySelectorAll(".block");
+let message = document.querySelector("#text");
 let resetButton = document.querySelector("#reset");
 
 let currentPlayer = "X";
